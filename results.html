@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Testler | Ses Tabanlı Rastgelelik</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="logo">AE</span><span>Audio Entropy Crypto</span></a>
+      <button class="nav__toggle" aria-label="Menüyü aç/kapat" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav__links" aria-label="Ana menü">
+        <a href="index.html">Genel Bakış</a>
+        <a href="method.html">Yöntem</a>
+        <a class="active" href="results.html">Testler</a>
+        <a href="security.html">Güvenlik</a>
+        <a href="contact.html">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Testler ve Bulgular</h1>
+    <p class="lead">
+      Testlerde cihazların bağımsız ses verilerinden tutarlı anahtarlar üretebildiği ve şifreli iletişimin
+      hatasız şekilde gerçekleştirilebildiği gözlemlenmiştir.
+    </p>
+
+    <div class="grid3">
+      <div class="stat">
+        <div class="stat__k">Anahtar Tutarlılığı</div>
+        <div class="stat__v">✓</div>
+        <div class="stat__d">İki cihazda aynı anahtar</div>
+      </div>
+      <div class="stat">
+        <div class="stat__k">İletişim Hatası</div>
+        <div class="stat__v">0</div>
+        <div class="stat__d">Şifreli mesajlar hatasız</div>
+      </div>
+      <div class="stat">
+        <div class="stat__k">Ek Güvenlik</div>
+        <div class="stat__v">+</div>
+        <div class="stat__d">Ses tabanlı entropi katkısı</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Ölçüm tablosu (şablon)</h2>
+      <p class="muted">Kendi metriklerini buraya girmen için hazır şablon:</p>
+      <div class="table">
+        <div class="row head"><div>Senaryo</div><div>Pencere</div><div>Başarı</div><div>Gecikme</div><div>Açıklama</div></div>
+        <div class="row"><div>Aynı ortam</div><div>—</div><div>—</div><div>—</div><div>Örn. aynı odada 2 cihaz</div></div>
+        <div class="row"><div>Farklı ortam</div><div>—</div><div>—</div><div>—</div><div>Örn. saldırgan dinleme</div></div>
+        <div class="row"><div>Gürültülü ortam</div><div>—</div><div>—</div><div>—</div><div>Örn. dış mekan</div></div>
+      </div>
+      <p class="muted small">
+        İstersen ölçüm değerlerini gönder; tabloyu gerçek sonuçlarla doldurup daha “akademik rapor” gibi yapayım.
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="muted small">© <span id="year"></span></div>
+      <div class="footer__links">
+        <a href="method.html">Yöntem</a><a href="security.html">Güvenlik</a><a href="contact.html">İletişim</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

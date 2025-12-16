@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Güvenlik | Ses Tabanlı Rastgelelik</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="logo">AE</span><span>Audio Entropy Crypto</span></a>
+      <button class="nav__toggle" aria-label="Menüyü aç/kapat" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav__links" aria-label="Ana menü">
+        <a href="index.html">Genel Bakış</a>
+        <a href="method.html">Yöntem</a>
+        <a href="results.html">Testler</a>
+        <a class="active" href="security.html">Güvenlik</a>
+        <a href="contact.html">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Güvenlik Değerlendirmesi</h1>
+    <p class="lead">
+      Amaç, anahtar değişiminde rastgelelik zayıflığından kaynaklanan riskleri azaltmak ve ağ dinlemesine karşı
+      ek dayanıklılık kazandırmaktır.
+    </p>
+
+    <div class="grid2">
+      <div class="card">
+        <h2>Tehdit modeli (özet)</h2>
+        <ul class="bullets">
+          <li><b>Pasif dinleyici:</b> Ağ trafiğini yakalayan üçüncü taraf</li>
+          <li><b>Aktif saldırgan:</b> Mesaj değiştirmeyi deneyen taraf</li>
+          <li><b>Tek cihaz ele geçirilmesi:</b> Bir uç cihazın geçici erişimi</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Neden tek başına ağ verisi yetmez?</h2>
+        <p>
+          Anahtar üretiminde ses entropisi katkısı bulunur. Saldırgan ağ paketlerini görse bile,
+          aynı çevresel sesten türeyen entropiyi elde edemediği sürece aynı anahtarı türetemez.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Önerilen iyileştirmeler (isteğe bağlı)</h2>
+      <ul class="bullets">
+        <li>AES-128 yerine/yanına <b>AEAD</b> (örn. AES-GCM / ChaCha20-Poly1305) ile bütünlüğü “tek parça” sağlamak</li>
+        <li>Entropi kalitesi için sağlık testleri (bias, tekrar, min-entropy tahmini)</li>
+        <li>Fuzzy extractor / hata düzeltme (ses farklılıklarında anahtar tutarlılığı için)</li>
+        <li>Replay koruması (nonce / timestamp / oturum kimliği)</li>
+      </ul>
+      <p class="muted small">
+        Buraya, kullandığın gerçek protokol adlarını ve parametrelerini eklersen sayfa daha güçlü görünür.
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="muted small">© <span id="year"></span></div>
+      <div class="footer__links">
+        <a href="method.html">Yöntem</a><a href="results.html">Testler</a><a href="contact.html">İletişim</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

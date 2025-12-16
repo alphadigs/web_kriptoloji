@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ses Tabanlı Rastgelelik ile Güvenli Anahtar Türetilmesi</title>
+  <meta name="description" content="Cihazlar arası güvenli iletişim için ses tabanlı ek entropi ve modern anahtar değişimiyle ortak gizli anahtar türeten şifreleme sistemi." />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#content">İçeriğe geç</a>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="logo">AE</span>
+        <span>Audio Entropy Crypto</span>
+      </a>
+
+      <button class="nav__toggle" aria-label="Menüyü aç/kapat" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__links" aria-label="Ana menü">
+        <a class="active" href="index.html">Genel Bakış</a>
+        <a href="method.html">Yöntem</a>
+        <a href="results.html">Testler</a>
+        <a href="security.html">Güvenlik</a>
+        <a href="contact.html">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <p class="pill">Ar-Ge Projesi • Ses tabanlı entropi • AES-128</p>
+          <h1>Ses tabanlı rastgelelik katkısıyla cihazlar arası güvenli iletişim</h1>
+          <p class="lead">
+            Şifreleyici cihazdan elde edilen çevresel ses verileriyle ek entropi üretilir.
+            Bu entropi modern anahtar değişim adımıyla birleştirilerek iki cihaz arasında ortak gizli anahtar türetilir.
+            Ağ üzerinden dinlenen veriler tek başına anahtar üretimi için yeterli olmaz.
+          </p>
+
+          <div class="cta">
+            <a class="btn" href="method.html">Yöntemi incele</a>
+            <a class="btn btn--ghost" href="results.html">Test sonuçları</a>
+          </div>
+
+          <div class="chips">
+            <span class="chip">Ses işleme</span>
+            <span class="chip">Entropi çıkarımı</span>
+            <span class="chip">Anahtar türetme</span>
+            <span class="chip">Handshake protokolü</span>
+            <span class="chip">AES-128</span>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="card">
+            <h2>Özet</h2>
+            <p>
+              Ses kayıtları işlenerek rastgelelik değeri çıkarılır, anahtar türetme fonksiyonuna dahil edilir.
+              Cihazlar bu değeri güvenli bir el sıkışma protokolü ile ortak kullanarak tutarlı ortak anahtar üretir.
+              Mesajlar AES-128 tabanlı şifreleme ile korunur.
+            </p>
+            <div class="mini">
+              <div class="mini__item">
+                <div class="mini__k">Amaç</div>
+                <div class="mini__v">Rastgelelik eksikliğini gidermek</div>
+              </div>
+              <div class="mini__item">
+                <div class="mini__k">Katkı</div>
+                <div class="mini__v">Ek entropi + modern anahtar değişimi</div>
+              </div>
+              <div class="mini__item">
+                <div class="mini__k">Çıktı</div>
+                <div class="mini__v">Ortak gizli anahtar + şifreli iletişim</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card card--muted">
+            <h3>Anahtar Kelimeler</h3>
+            <p class="keywords">
+              Güvenli iletişim, ses tabanlı rastgelelik, entropi, anahtar değişimi, anahtar türetme fonksiyonu, el sıkışma protokolü, AES-128
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="hero__bg" aria-hidden="true"></div>
+    </section>
+
+    <section class="container section">
+      <h2>Proje hedefi</h2>
+      <div class="grid3">
+        <div class="feature">
+          <h3>Ek güvenlik katmanı</h3>
+          <p>Mevcut anahtar değişim süreçlerine çevresel seslerden üretilen entropi ekleyerek saldırı yüzeyini daraltır.</p>
+        </div>
+        <div class="feature">
+          <h3>Dinlemeye dayanıklılık</h3>
+          <p>Ağ üzerinden yakalanan veriler tek başına anahtar üretimine yetmediği için üçüncü kişi riski azalır.</p>
+        </div>
+        <div class="feature">
+          <h3>Tutarlı ortak anahtar</h3>
+          <p>İki cihazın bağımsız üretimleri uyumlu hale getirilerek şifreli iletişim hatasız çalıştırılır.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="callout">
+        <div>
+          <h2>Siteyi özelleştirelim</h2>
+          <p>
+            İstersen buraya ekip/kurum adı, proje adı, kullanılan algoritmanın adı (örn. ECDH, HKDF, vb.) ve ölçümler
+            (başarı oranı, hata payı, gecikme) gibi detayları ekleyebiliriz.
+          </p>
+        </div>
+        <a class="btn" href="contact.html">İletişim sayfası</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <div class="brand brand--footer">
+          <span class="logo">AE</span><span>Audio Entropy Crypto</span>
+        </div>
+        <p class="muted">Ses tabanlı ek entropi ile ortak gizli anahtar türetimi üzerine Ar-Ge proje sayfası.</p>
+      </div>
+      <div class="footer__links">
+        <a href="method.html">Yöntem</a>
+        <a href="results.html">Testler</a>
+        <a href="security.html">Güvenlik</a>
+        <a href="contact.html">İletişim</a>
+      </div>
+      <div class="muted small">© <span id="year"></span> • Statik site • Netlify uyumlu</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

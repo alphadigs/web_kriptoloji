@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>İletişim | Ses Tabanlı Rastgelelik</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="logo">AE</span><span>Audio Entropy Crypto</span></a>
+      <button class="nav__toggle" aria-label="Menüyü aç/kapat" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav__links" aria-label="Ana menü">
+        <a href="index.html">Genel Bakış</a>
+        <a href="method.html">Yöntem</a>
+        <a href="results.html">Testler</a>
+        <a href="security.html">Güvenlik</a>
+        <a class="active" href="contact.html">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>İletişim</h1>
+    <p class="lead">Bu alanı kendi bilgilerinle doldurup Netlify’da yayınlayabilirsin.</p>
+
+    <div class="grid2">
+      <div class="card">
+        <h2>Bilgiler</h2>
+        <p class="muted">Örnek:</p>
+        <ul class="bullets">
+          <li><b>Proje:</b> Ses Tabanlı Rastgelelik ile Güvenli Anahtar Türetilmesi</li>
+          <li><b>E-posta:</b> yourmail@example.com</li>
+          <li><b>GitHub:</b> github.com/yourname</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Mesaj</h2>
+        <p class="muted small">
+          Statik sitede form çalıştırmak için Netlify Forms kullanabilirsin:
+          <span class="code">data-netlify="true"</span>
+        </p>
+
+        <form name="contact" method="POST" data-netlify="true">
+          <label>Ad Soyad
+            <input name="name" required />
+          </label>
+          <label>E-posta
+            <input name="email" type="email" required />
+          </label>
+          <label>Mesaj
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn" type="submit">Gönder</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="muted small">© <span id="year"></span></div>
+      <div class="footer__links">
+        <a href="index.html">Genel</a><a href="method.html">Yöntem</a><a href="results.html">Testler</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

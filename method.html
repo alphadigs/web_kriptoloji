@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yöntem | Ses Tabanlı Rastgelelik</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="logo">AE</span><span>Audio Entropy Crypto</span></a>
+      <button class="nav__toggle" aria-label="Menüyü aç/kapat" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav__links" aria-label="Ana menü">
+        <a href="index.html">Genel Bakış</a>
+        <a class="active" href="method.html">Yöntem</a>
+        <a href="results.html">Testler</a>
+        <a href="security.html">Güvenlik</a>
+        <a href="contact.html">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Yöntem</h1>
+    <p class="lead">
+      Ses verilerinden elde edilen ek entropi, modern bir anahtar değişim adımı ile birleştirilerek
+      iki cihaz arasında ortak gizli anahtar türetilir. Türetilen anahtar ile AES-128 tabanlı şifreleme yapılır.
+    </p>
+
+    <div class="card">
+      <h2>Akış</h2>
+      <ol class="steps">
+        <li><b>Ses toplama:</b> Şifreleyici cihaz çevresel sesi kısa pencerelerde kaydeder.</li>
+        <li><b>Ön işleme:</b> Normalizasyon, gürültü azaltma / band sınırlandırma gibi adımlar uygulanır.</li>
+        <li><b>Özellik çıkarımı:</b> Zaman/frekans alanında enerji, spektral özetler veya seçilen özellikler çıkarılır.</li>
+        <li><b>Entropi üretimi:</b> Özellikler sabit uzunluklu bir bit dizisine dönüştürülür (quantization + hashing gibi).</li>
+        <li><b>Anahtar değişimi:</b> (Örn. ECDH) ile elde edilen paylaşılan sır, ses entropisi ile birleştirilir.</li>
+        <li><b>KDF:</b> HKDF benzeri bir KDF ile <i>ortak anahtar</i> türetilir.</li>
+        <li><b>Handshake:</b> Taraflar tutarlılığı doğrular (örn. doğrulama etiketi / MAC).</li>
+        <li><b>Şifreleme:</b> Mesajlar AES-128 ile şifrelenir, bütünlük için MAC/AEAD tercih edilir.</li>
+      </ol>
+      <p class="muted small">
+        Not: Buradaki adımlar konsept akışıdır. Kullandığın gerçek bileşenleri (algoritma isimleri, parametreler)
+        kolayca buraya yerleştirebilirsin.
+      </p>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h2>Rastgelelik katkısı neden işe yarar?</h2>
+        <p>
+          Ağ trafiğini dinleyen bir saldırgan, anahtar değişimi sırasında iletilen bilgileri görse bile
+          ses tabanlı entropiye erişemediği için aynı anahtarı yeniden üretemez.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Uygulama notları</h2>
+        <ul class="bullets">
+          <li>Ses penceresi ve örnekleme oranı tutarlılığı</li>
+          <li>Cihazlar arası senkronizasyon (zaman kayması toleransı)</li>
+          <li>Entropi ölçümü / sağlık testi (bias kontrolü)</li>
+          <li>Hata düzeltme / fuzzy extractor (gerekirse)</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="muted small">© <span id="year"></span></div>
+      <div class="footer__links">
+        <a href="index.html">Genel</a><a href="results.html">Testler</a><a href="contact.html">İletişim</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
